@@ -1,0 +1,7 @@
+{
+  "name": "levelone-notice",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "mkdir -p .output && cp notice.html .output/index.html"
+  }
+}
