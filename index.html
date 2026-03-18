@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Platform Update - Levelone</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background: #0f172a;
+            color: #ffffff;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            text-align: center;
+            padding-bottom: 50px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 550px;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 1.875rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+            letter-spacing: -0.025em;
+        }
+
+        .message-box {
+            background: rgba(59, 130, 246, 0.05);
+            border: 1px dashed rgba(59, 130, 246, 0.3);
+            border-radius: 20px;
+            padding: 24px;
+            margin-bottom: 32px;
+            text-align: left;
+        }
+
+        .message-box h3 {
+            margin: 0 0 12px;
+            color: #3b82f6;
+            font-size: 1.125rem;
+        }
+
+        .message-box p {
+            margin: 0;
+            color: #94a3b8;
+            font-size: 0.9375rem;
+            line-height: 1.6;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(59, 130, 246, 0.1);
+            color: #3b82f6;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+            border: 1px solid rgba(59, 130, 246, 0.2);
+        }
+
+        .batch-grid {
+            display: grid;
+            gap: 16px;
+        }
+
+        .batch-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 24px;
+            border-radius: 20px;
+            text-decoration: none;
+            color: white;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            text-align: left;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .batch-card:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: #3b82f6;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px -10px rgba(59, 130, 246, 0.3);
+        }
+
+        .batch-card h2 {
+            margin: 0;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #3b82f6;
+        }
+
+        .batch-card p {
+            margin: 8px 0 0;
+            font-size: 0.875rem;
+            color: #64748b;
+        }
+
+        .batch-card .arrow {
+            position: absolute;
+            right: 24px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.5rem;
+            opacity: 0.3;
+            transition: all 0.2s;
+        }
+
+        .batch-card:hover .arrow {
+            opacity: 1;
+            right: 20px;
+        }
+
+        .footer {
+            margin-top: 48px;
+            color: #475569;
+            font-size: 0.75rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <span class="badge">Performance Boost Update</span>
+        <h1>Levelone Workspace Upgrade</h1>
+
+        <!-- Explanation Box -->
+        <div class="message-box">
+            <h3>⚡ Why the Switch to Vercel?</h3>
+            <p>
+                To provide you with a <b>faster and more stable experience</b>, we have migrated our learning
+                infrastructure to <b>Vercel Edge.</b> This switch prevents technical glitches, improves video playback
+                speed, and ensures your learning progress is synced instantly across high-performance servers globally.
+            </p>
+        </div>
+
+        <p style="text-align: center; color: #ffffff; font-weight: 600;">Select your Workspace below:</p>
+
+        <div class="batch-grid">
+            <!-- BATCH 1 -->
+            <a href="https://webdev1-gamma.vercel.app/" class="batch-card">
+                <h2>Batch One</h2>
+                <p>High Performance Track</p>
+                <span class="arrow">→</span>
+            </a>
+
+            <!-- BATCH 2 -->
+            <a href="https://webdev2-gamma-three.vercel.app/" class="batch-card">
+                <h2>Batch Two</h2>
+                <p>High Performance Track</p>
+                <span class="arrow">→</span>
+            </a>
+        </div>
+
+        <div class="footer">
+            Helping 1,000+ students build the future. 🚀
+        </div>
+    </div>
+</body>
+
+</html>
